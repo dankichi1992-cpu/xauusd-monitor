@@ -1561,8 +1561,9 @@
       "price": 3643.52,
       "level": 3643.05,
       "source": "Deriv Gold/USD",
-      "delivery": "pending_or_unknown",
-      "outcomes": {}
+      "delivery": "accepted_by_ntfy",
+      "outcomes": {},
+      "acceptedAt": 1796109332
     }
   ],
   "trendObservation": {
