@@ -1699,6 +1699,13 @@
           "directionalChange": -2.6,
           "favorableExcursion": 0.87,
           "adverseExcursion": 2.86
+        },
+        "60": {
+          "status": "complete",
+          "close": 3665.52,
+          "directionalChange": 1.11,
+          "favorableExcursion": 2.77,
+          "adverseExcursion": 4.83
         }
       },
       "acceptedAt": 1796239842
