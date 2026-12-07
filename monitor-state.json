@@ -1,5 +1,5 @@
 {
-  "last": 1796656500,
+  "last": 1796675400,
   "signals": [
     {
       "end": 1793992500,
@@ -1995,14 +1995,23 @@
         }
       },
       "acceptedAt": 1796656532
+    },
+    {
+      "end": 1796675400,
+      "detectedAt": 1796675440,
+      "d": 1,
+      "price": 3775.89,
+      "level": 3770.11,
+      "source": "Deriv Gold/USD",
+      "delivery": "pending_or_unknown",
+      "outcomes": {}
     }
   ],
   "trendObservation": {
-    "end": 1796670000,
-    "key": "ema-state-v1:0:1",
-    "m15": 0,
+    "end": 1796675400,
+    "key": "ema-state-v1:1:1",
+    "m15": 1,
     "h1": 1,
-    "delivery": "accepted_by_ntfy",
-    "acceptedAt": 1796670055
+    "delivery": "pending_or_unknown"
   }
 }
