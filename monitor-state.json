@@ -2055,8 +2055,9 @@
       "price": 3782.79,
       "level": 3774.35,
       "source": "Deriv Gold/USD",
-      "delivery": "pending_or_unknown",
-      "outcomes": {}
+      "delivery": "accepted_by_ntfy",
+      "outcomes": {},
+      "acceptedAt": 1796807742
     }
   ],
   "trendObservation": {
@@ -2064,6 +2065,7 @@
     "key": "ema-state-v1:1:1",
     "m15": 1,
     "h1": 1,
-    "delivery": "pending_or_unknown"
+    "delivery": "accepted_by_ntfy",
+    "acceptedAt": 1796807742
   }
 }
