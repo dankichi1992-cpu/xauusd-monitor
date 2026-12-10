@@ -2218,6 +2218,10 @@
           "directionalChange": 5.19,
           "favorableExcursion": 5.42,
           "adverseExcursion": 2
+        },
+        "60": {
+          "status": "unavailable",
+          "reason": "missing_candles_or_market_closed"
         }
       }
     }
