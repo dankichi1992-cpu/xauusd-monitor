@@ -2292,6 +2292,13 @@
           "directionalChange": 5.24,
           "favorableExcursion": 7.32,
           "adverseExcursion": 0.08
+        },
+        "60": {
+          "status": "complete",
+          "close": 3650.59,
+          "directionalChange": 3.2,
+          "favorableExcursion": 11.04,
+          "adverseExcursion": 0.08
         }
       },
       "acceptedAt": 1796956244
@@ -2304,7 +2311,15 @@
       "level": 3646.47,
       "source": "Deriv Gold/USD",
       "delivery": "accepted_by_ntfy",
-      "outcomes": {},
+      "outcomes": {
+        "15": {
+          "status": "complete",
+          "close": 3650.59,
+          "directionalChange": -4.25,
+          "favorableExcursion": 0.64,
+          "adverseExcursion": 4.25
+        }
+      },
       "acceptedAt": 1796958932
     }
   ],
