@@ -2558,9 +2558,9 @@
     }
   ],
   "trendObservation": {
-    "end": 1797556500,
-    "key": "ema-state-v1:1:1",
-    "m15": 1,
+    "end": 1797560100,
+    "key": "ema-state-v1:0:1",
+    "m15": 0,
     "h1": 1,
     "delivery": "pending_or_unknown"
   }
