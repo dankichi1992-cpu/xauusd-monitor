@@ -2877,11 +2877,10 @@
     }
   ],
   "trendObservation": {
-    "end": 1798007400,
-    "key": "ema-state-v1:-1:-1",
-    "m15": -1,
+    "end": 1798009200,
+    "key": "ema-state-v1:0:-1",
+    "m15": 0,
     "h1": -1,
-    "delivery": "accepted_by_ntfy",
-    "acceptedAt": 1798007457
+    "delivery": "pending_or_unknown"
   }
 }
