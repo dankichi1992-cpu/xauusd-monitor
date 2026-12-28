@@ -3020,6 +3020,13 @@
           "directionalChange": 1.8,
           "favorableExcursion": 3.24,
           "adverseExcursion": 2.15
+        },
+        "60": {
+          "status": "complete",
+          "close": 3584.24,
+          "directionalChange": 9.19,
+          "favorableExcursion": 9.19,
+          "adverseExcursion": 6.66
         }
       },
       "acceptedAt": 1798461050
