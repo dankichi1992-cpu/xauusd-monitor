@@ -1,5 +1,5 @@
 {
-  "last": 1798567200,
+  "last": 1798570800,
   "signals": [
     {
       "end": 1793992500,
@@ -3134,6 +3134,16 @@
         }
       },
       "acceptedAt": 1798567257
+    },
+    {
+      "end": 1798570800,
+      "detectedAt": 1798570862,
+      "d": -1,
+      "price": 3546.53,
+      "level": 3548.27,
+      "source": "Deriv Gold/USD",
+      "delivery": "pending_or_unknown",
+      "outcomes": {}
     }
   ],
   "trendObservation": {
