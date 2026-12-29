@@ -3143,7 +3143,15 @@
       "level": 3548.27,
       "source": "Deriv Gold/USD",
       "delivery": "accepted_by_ntfy",
-      "outcomes": {},
+      "outcomes": {
+        "15": {
+          "status": "complete",
+          "close": 3544.27,
+          "directionalChange": 2.26,
+          "favorableExcursion": 3.37,
+          "adverseExcursion": 0.48
+        }
+      },
       "acceptedAt": 1798570864
     }
   ],
